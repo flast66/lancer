@@ -1,2 +1,0 @@
-# lancer
-Terminal launcher
