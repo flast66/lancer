@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cmdnav"
+version = "1.0.0"
+description = "Navigateur de commandes en terminal dans l'esprit de ranger"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[project.scripts]
+cmdnav = "cmdnav.__main__:main"
+
+[tool.setuptools]
+packages = ["cmdnav"]
+
+[tool.setuptools.package-data]
+cmdnav = ["commands.json"]
